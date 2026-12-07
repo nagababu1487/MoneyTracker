@@ -20,8 +20,7 @@ public class ApiConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/api/**")
-                    .allowedOrigins("http://localhost:5173",
-                    	    "http://10.95.181.200")
+                    .allowedOrigins("http://localhost:5173")
                     .allowedMethods("GET", "POST", "OPTIONS")
                     .allowedHeaders("*");
             }
