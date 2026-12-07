@@ -25,7 +25,7 @@ public class ApiController {
         this.encoder = encoder;
     }
     
-    @GetMapping("/")
+    @GetMapping("")
     public String home() {
         return "MoneyTracker Backend is Running Successfully!";
     }
