@@ -1,0 +1,27 @@
+# Eclipse workspace files
+.metadata/
+.settings/
+.classpath
+.project
+
+# Java build files
+target/
+bin/
+build/
+
+# Node modules
+node_modules/
+.next/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
