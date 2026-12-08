@@ -78,14 +78,48 @@ export default function App() {
   }
 
   if (page === 'welcome' && !token) return <main className="welcome">
-    <div className="welcome-card">
-      <div className="brand-icon">₹</div>
-      <p className="eyebrow">SIMPLE • PRIVATE • ORGANIZED</p>
-      <h1>Your money,<br/><span>clearly tracked.</span></h1>
-      <p className="muted">Keep a simple record of every amount received and returned.</p>
-      <button className="primary full" onClick={() => { setMode('login'); setPage('auth') }}>Get started <span>→</span></button>
-      <p className="small">A personal money ledger</p>
-    </div>
+    <div className="welcome-glow welcome-glow-a" aria-hidden="true" />
+    <div className="welcome-glow welcome-glow-b" aria-hidden="true" />
+    <section className="welcome-card" aria-label="Nani Money Tracker">
+      <header className="welcome-brand">
+        <div className="welcome-logo" aria-hidden="true">
+          <svg className="welcome-logo-ring" viewBox="0 0 48 48" fill="none">
+            <rect x="2" y="2" width="44" height="44" rx="14" stroke="url(#naniLogoGrad)" strokeWidth="1.5" />
+            <path d="M12 33L19 26L25 30L36 17" stroke="url(#naniLogoGrad)" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" opacity="0.35" />
+            <defs>
+              <linearGradient id="naniLogoGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+                <stop stopColor="#5eead4" />
+                <stop offset="1" stopColor="#38bdf8" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <span className="welcome-logo-symbol">₹</span>
+        </div>
+        <div className="welcome-brand-text">
+          <span className="welcome-brand-name">NANI MONEY TRACKER</span>
+          <span className="welcome-brand-tag">SIMPLE • PRIVATE • ORGANIZED</span>
+        </div>
+      </header>
+
+      <div className="welcome-hero">
+        <p className="welcome-motto">Your Money. Your Control. Your Clarity.</p>
+        <h1>Your Money,<br /><span className="hero-highlight">Clearly Tracked</span>.</h1>
+        <p className="welcome-desc">Keep track of every rupee received, paid, and returned. Manage your personal finances with confidence.</p>
+        <p className="welcome-subdesc">Track every amount received, every payment made, and every rupee returned. Stay financially organized with ease.</p>
+      </div>
+
+      <div className="welcome-cta-wrap">
+        <button className="welcome-cta" onClick={() => { setMode('login'); setPage('auth') }}>
+          <span>Get Started</span>
+          <span className="cta-arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <footer className="welcome-footer">
+        <p className="welcome-ledger-title">Your Personal Money Ledger</p>
+        <p className="welcome-ledger-sub">Made for smarter money management.</p>
+      </footer>
+    </section>
   </main>
 
   if (page === 'auth' && !token) return <main className="auth-wrap">
